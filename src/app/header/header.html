@@ -1,3 +1,14 @@
+<style>
+  #ToastrStyle {
+    cursor: pointer;
+    color: blue;
+    transition: height ease-in;
+  }
+  #ToastrStyle:hover {
+    transform: scaleY(1.8);
+    color: black;
+  }
+</style>
 <!-- loader start -->
 <div class="loader_skeleton">
   <header class="header-tools">
@@ -9,6 +20,7 @@
               <ul>
                 <li>Welcome to Our store Multikart</li>
                 <li><i class="fa fa-phone" aria-hidden="true"></i>Call Us: 123 - 456 - 7890</li>
+                <li>Click me For Troast</li>
               </ul>
             </div>
           </div>
@@ -315,6 +327,7 @@
             <ul>
               <li>Welcome to Our store Multikart</li>
               <li><i class="fa fa-phone" aria-hidden="true"></i>Call Us: 123 - 456 - 7890</li>
+              <li (click)="OnClickToastr()" id="ToastrStyle">Click me For Toastr</li>
             </ul>
           </div>
         </div>
